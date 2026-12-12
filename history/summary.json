@@ -4,17 +4,17 @@
     "url": "https://$US_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/$us_site.ico",
     "slug": "rsos",
-    "status": "down",
-    "uptime": "97.09%",
-    "uptimeDay": "78.43%",
-    "uptimeWeek": "55.19%",
-    "uptimeMonth": "59.16%",
-    "uptimeYear": "85.86%",
-    "time": 1033,
-    "timeDay": 390,
-    "timeWeek": 344,
-    "timeMonth": 1247,
-    "timeYear": 848,
+    "status": "up",
+    "uptime": "97.08%",
+    "uptimeDay": "77.30%",
+    "uptimeWeek": "51.95%",
+    "uptimeMonth": "59.10%",
+    "uptimeYear": "85.80%",
+    "time": 1024,
+    "timeDay": 268,
+    "timeWeek": 356,
+    "timeMonth": 1246,
+    "timeYear": 847,
     "dailyMinutesDown": {
       "2026-08-30": 256,
       "2026-08-31": 654,
@@ -112,7 +112,7 @@
       "2026-12-08": 955,
       "2026-12-11": 718,
       "2026-12-10": 1,
-      "2026-12-12": 0
+      "2026-12-12": 327
     }
   },
   {
@@ -127,9 +127,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.27%",
     "time": 533,
-    "timeDay": 549,
-    "timeWeek": 441,
-    "timeMonth": 416,
+    "timeDay": 485,
+    "timeWeek": 447,
+    "timeMonth": 419,
     "timeYear": 521,
     "dailyMinutesDown": {
       "2025-12-16": 21,
@@ -170,11 +170,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 220,
-    "timeDay": 142,
-    "timeWeek": 149,
-    "timeMonth": 152,
-    "timeYear": 199,
+    "time": 219,
+    "timeDay": 67,
+    "timeWeek": 137,
+    "timeMonth": 149,
+    "timeYear": 198,
     "dailyMinutesDown": {}
   }
 ]
