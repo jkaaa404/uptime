@@ -6,10 +6,10 @@
     "slug": "rsos",
     "status": "down",
     "uptime": "97.09%",
-    "uptimeDay": "81.67%",
+    "uptimeDay": "78.33%",
     "uptimeWeek": "79.16%",
     "uptimeMonth": "61.13%",
-    "uptimeYear": "85.80%",
+    "uptimeYear": "85.79%",
     "time": 997,
     "timeDay": 480,
     "timeWeek": 446,
@@ -114,7 +114,7 @@
       "2026-12-13": 587,
       "2026-12-16": 251,
       "2026-12-17": 264,
-      "2026-12-18": 0
+      "2026-12-18": 48
     }
   },
   {
@@ -127,7 +127,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.41%",
+    "uptimeYear": "96.42%",
     "time": 530,
     "timeDay": 377,
     "timeWeek": 406,
