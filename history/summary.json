@@ -4,16 +4,16 @@
     "url": "https://$US_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/$us_site.ico",
     "slug": "rsos",
-    "status": "down",
-    "uptime": "97.79%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "71.92%",
+    "status": "up",
+    "uptime": "97.78%",
+    "uptimeDay": "90.61%",
+    "uptimeWeek": "70.58%",
     "uptimeMonth": "66.49%",
-    "uptimeYear": "89.18%",
+    "uptimeYear": "89.15%",
     "time": 988,
-    "timeDay": 313,
-    "timeWeek": 438,
-    "timeMonth": 429,
+    "timeDay": 373,
+    "timeWeek": 440,
+    "timeMonth": 430,
     "timeYear": 778,
     "dailyMinutesDown": {
       "2026-09-20": 581,
@@ -102,7 +102,7 @@
       "2026-12-20": 196,
       "2026-12-21": 505,
       "2026-12-22": 738,
-      "2026-12-24": 0
+      "2026-12-24": 135
     }
   },
   {
@@ -116,11 +116,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.36%",
-    "time": 528,
-    "timeDay": 422,
-    "timeWeek": 378,
-    "timeMonth": 405,
-    "timeYear": 515,
+    "time": 529,
+    "timeDay": 523,
+    "timeWeek": 408,
+    "timeMonth": 412,
+    "timeYear": 516,
     "dailyMinutesDown": {
       "2025-12-30": 583,
       "2025-12-29": 1440,
@@ -154,9 +154,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 216,
-    "timeDay": 154,
-    "timeWeek": 97,
-    "timeMonth": 137,
+    "timeDay": 274,
+    "timeWeek": 134,
+    "timeMonth": 145,
     "timeYear": 194,
     "dailyMinutesDown": {}
   }
