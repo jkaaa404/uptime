@@ -1,7 +1,7 @@
 url: https://$US_SITE
-status: down
-code: 530
-responseTime: 72
-lastUpdated: 2027-01-02T03:14:04.182Z
+status: up
+code: 200
+responseTime: 757
+lastUpdated: 2027-01-02T10:46:42.592Z
 startTime: 2022-02-02T01:20:18.000Z
 generator: Upptime <https://github.com/upptime/upptime>
